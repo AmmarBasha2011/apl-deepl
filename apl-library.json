@@ -1,20 +1,20 @@
 {
-  "name": "deepl",
-  "package": "deepl",
-  "version": "1.0.0",
-  "title": "مكتبة deepl — مكتبة deepl للغة APL للغة APL",
-  "description": "مكتبة deepl للغة APL. كلمات عربية للغة APL تلف حزمة deepl.",
-  "entry": "deepl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "deepl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "deepl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-deepl"
+ "name": "deepl",
+ "package": "deepl",
+ "version": "1.0.0",
+ "title": "مكتبة deepl للغة APL",
+ "description": "مكتبة deepl للغة APL. كلمات عربية للغة APL تلف حزمة deepl.",
+ "entry": "deepl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "deepl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "deepl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-deepl"
 }
